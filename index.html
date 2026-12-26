@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="calculator" aria-label="Calculator">
+        <header class="display">
+          <p class="expression" id="expression" aria-live="polite">0</p>
+          <output class="result" id="result" for="keys">0</output>
+        </header>
+
+        <div class="keys" id="keys" role="group" aria-label="Calculator keys">
+          <button type="button" data-action="clear" class="key key-fn">AC</button>
+          <button type="button" data-action="sign" class="key key-fn">+/−</button>
+          <button type="button" data-action="percent" class="key key-fn">%</button>
+          <button type="button" data-operator="divide" class="key key-op" aria-label="Divide">÷</button>
+
+          <button type="button" data-digit="7" class="key">7</button>
+          <button type="button" data-digit="8" class="key">8</button>
+          <button type="button" data-digit="9" class="key">9</button>
+          <button type="button" data-operator="multiply" class="key key-op" aria-label="Multiply">×</button>
+
+          <button type="button" data-digit="4" class="key">4</button>
+          <button type="button" data-digit="5" class="key">5</button>
+          <button type="button" data-digit="6" class="key">6</button>
+          <button type="button" data-operator="subtract" class="key key-op" aria-label="Subtract">−</button>
+
+          <button type="button" data-digit="1" class="key">1</button>
+          <button type="button" data-digit="2" class="key">2</button>
+          <button type="button" data-digit="3" class="key">3</button>
+          <button type="button" data-operator="add" class="key key-op" aria-label="Add">+</button>
+
+          <button type="button" data-digit="0" class="key key-zero">0</button>
+          <button type="button" data-action="decimal" class="key">.</button>
+          <button type="button" data-action="equals" class="key key-eq" aria-label="Equals">=</button>
+        </div>
+      </section>
+
+      <aside class="history" aria-label="Recent calculations">
+        <h2>History</h2>
+        <ul id="history">
+          <li class="empty">No calculations yet</li>
+        </ul>
+      </aside>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
